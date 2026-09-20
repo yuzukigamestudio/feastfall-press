@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Feastfall — Press Kit</title>
+<meta name="description" content="A roguelite deckbuilder about cooking three courses for monsters who devour worlds and never feel full.">
+<meta property="og:title" content="Feastfall — Press Kit">
+<meta property="og:description" content="A roguelite deckbuilder about cooking three courses for monsters who devour worlds and never feel full.">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#0a0405; --panel:#160b0c; --panel-strong:#241315; --line:#6a2c30;
+  --text:#e6d4c4; --muted:#b0847a; --gold-soft:#cf9f86; --gold-bright:#f6ead9;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{
+  margin:0;background:var(--ink);color:var(--text);
+  font:16px/1.65 ui-serif,Georgia,"Times New Roman",serif;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--gold-soft)}
+a:hover{color:var(--gold-bright)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px 96px}
+
+/* ── tray ───────────────────────────────────────────────────────────────── */
+.tray{
+  position:relative;background:var(--panel);border:6px solid var(--ink);
+  box-shadow:inset 0 0 0 4px var(--panel-strong),inset 0 0 0 7px var(--line),
+             10px 10px 0 rgba(0,0,0,.55);
+  background-image:
+    radial-gradient(circle at 20px 20px,var(--gold-soft) 0 2px,var(--ink) 2px 4px,transparent 5px),
+    radial-gradient(circle at calc(100% - 20px) 20px,var(--gold-soft) 0 2px,var(--ink) 2px 4px,transparent 5px),
+    radial-gradient(circle at 20px calc(100% - 20px),var(--gold-soft) 0 2px,var(--ink) 2px 4px,transparent 5px),
+    radial-gradient(circle at calc(100% - 20px) calc(100% - 20px),var(--gold-soft) 0 2px,var(--ink) 2px 4px,transparent 5px);
+  background-repeat:no-repeat;
+  padding:34px 30px;margin:26px 0;
+}
+
+/* ── header ─────────────────────────────────────────────────────────────── */
+header.hero{padding-top:34px;text-align:center}
+header.hero img.logo{display:block;width:min(520px,86%);height:auto;margin:0 auto 6px}
+header.hero .title{
+  margin:0;font-size:40px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-bright);
+}
+header.hero .tagline{margin:10px 0 2px;font-size:20px;color:var(--gold-soft);font-style:italic}
+header.hero .sub{margin:2px 0 0;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+.updated{margin-top:14px;color:var(--muted);font-size:13px}
+
+/* ── sticky nav ─────────────────────────────────────────────────────────── */
+nav.jump{
+  position:sticky;top:0;z-index:9;margin:22px 0 0;
+  background:var(--ink);border-bottom:2px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:2px;justify-content:center;padding:8px 6px;
+}
+nav.jump a{
+  display:block;padding:6px 11px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--muted);text-decoration:none;border:1px solid transparent;
+}
+nav.jump a:hover{color:var(--gold-bright);border-color:var(--line);background:var(--panel-strong)}
+
+/* ── sections ───────────────────────────────────────────────────────────── */
+section{margin-top:34px}
+h2{
+  margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid var(--line);
+  font-size:22px;letter-spacing:.11em;text-transform:uppercase;color:var(--gold-bright);
+}
+h3{margin:22px 0 6px;font-size:17px;color:var(--gold-soft);letter-spacing:.04em}
+p{margin:0 0 12px}
+
+/* ── factsheet table ────────────────────────────────────────────────────── */
+table.facts{border-collapse:collapse;width:100%}
+table.facts th,table.facts td{
+  text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--panel-strong);
+}
+table.facts th{
+  width:180px;color:var(--muted);font-weight:400;font-size:12px;
+  letter-spacing:.1em;text-transform:uppercase;padding-top:11px;
+}
+
+/* ── copy blocks ────────────────────────────────────────────────────────── */
+.copyblock{position:relative;border:1px solid var(--line);background:var(--panel-strong);padding:16px 18px;margin:0 0 16px}
+.copyblock .len{
+  position:absolute;top:-9px;left:12px;background:var(--panel);padding:0 8px;
+  font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
+}
+.copyblock p:last-child{margin-bottom:0}
+
+/* ── downloads ──────────────────────────────────────────────────────────── */
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:4px 0 0}
+.dl a{
+  display:block;min-width:190px;flex:1 1 190px;text-decoration:none;
+  border:3px solid var(--ink);background:var(--panel-strong);
+  box-shadow:0 0 0 2px var(--line),5px 5px 0 rgba(0,0,0,.5);
+  padding:13px 15px;
+}
+.dl a:hover{background:var(--line)}
+.dl b{display:block;color:var(--gold-bright);letter-spacing:.06em;text-transform:uppercase;font-size:14px}
+.dl span{display:block;color:var(--muted);font-size:12.5px;margin-top:3px}
+.dl em{display:block;color:var(--muted);font-size:11px;font-style:normal;margin-top:5px;opacity:.75}
+
+/* ── media grids ────────────────────────────────────────────────────────── */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+figure{margin:0}
+figure a{display:block}
+/* Every asset in the kit is pixel art, and the grid upscales the small ones
+   (icon-32 lands on a 280px column, a 9x blow-up). Browser-default smooth
+   scaling turns those into mush, so display them nearest-neighbour — the same
+   reason makePreview() resizes with the nearest kernel. */
+figure img,figure video{
+  display:block;width:100%;height:auto;background:var(--ink);
+  image-rendering:pixelated;
+  border:4px solid var(--ink);box-shadow:0 0 0 2px var(--line),5px 5px 0 rgba(0,0,0,.5);
+}
+figcaption{margin-top:7px;font-size:12.5px;color:var(--muted)}
+
+/* ── audio ──────────────────────────────────────────────────────────────── */
+.track{
+  border:3px solid var(--ink);background:var(--panel-strong);
+  box-shadow:0 0 0 2px var(--line),5px 5px 0 rgba(0,0,0,.5);
+  padding:14px 16px;margin:0 0 16px;
+}
+.track b{display:block;color:var(--gold-bright);font-size:15px;letter-spacing:.03em}
+/* color-scheme is the only cross-browser way to reach the native player: it
+   flips Chrome/Safari/Firefox to their DARK transport, which sits on the tray
+   instead of punching a light-grey pill through it. The vendor pseudo-elements
+   would need one hack per engine and break the moment one of them renames. */
+.track audio{display:block;width:100%;margin:11px 0 9px;color-scheme:dark}
+.track a{font-size:12.5px}
+
+/* ── embed ──────────────────────────────────────────────────────────────── */
+.embed{position:relative;padding-top:56.25%;border:5px solid var(--ink);box-shadow:0 0 0 2px var(--line),7px 7px 0 rgba(0,0,0,.5)}
+.embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* ── features ───────────────────────────────────────────────────────────── */
+ul.feat{list-style:none;margin:0;padding:0}
+ul.feat li{padding:11px 0;border-bottom:1px solid var(--panel-strong)}
+ul.feat li:last-child{border-bottom:0}
+ul.feat b{color:var(--gold-bright)}
+
+/* ── misc ───────────────────────────────────────────────────────────────── */
+.todo{
+  display:inline-block;background:#3a1416;border:1px dashed var(--gold-soft);
+  color:var(--gold-soft);padding:1px 7px;font-size:12.5px;
+}
+.empty{color:var(--muted);font-style:italic}
+footer{margin-top:40px;text-align:center;color:var(--muted);font-size:12.5px}
+.contact{font-size:19px;color:var(--gold-bright)}
+
+@media (max-width:640px){
+  .wrap{padding:0 12px 64px}
+  .tray{padding:24px 18px}
+  header.hero .title{font-size:30px}
+  table.facts th{width:auto;display:block;border:0;padding-bottom:0}
+  table.facts td{display:block;padding-top:2px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <img class="logo" src="images/logo/feastfall-logo.png" alt="Feastfall">
+    <p class="tagline">“Feed them. Or feed them.”</p>
+    <p class="sub">A roguelite buffet-builder — press kit</p>
+    <p class="updated">Press kit v1.0 · updated 2026-09-20 · build 2.0.1</p>
+  </header>
+
+  <nav class="jump">
+    <a href="#factsheet">Factsheet</a>
+    <a href="#description">Description</a>
+    <a href="#trailer">Trailer</a>
+    <a href="#screenshots">Screenshots</a>
+    <a href="#features">Features</a>
+    <a href="#history">History</a>
+    <a href="#art">Logo &amp; art</a>
+    <a href="#music">Music</a>
+    <a href="#video">Video permission</a>
+    <a href="#credits">Credits &amp; contact</a>
+  </nav>
+
+  <div class="tray">
+    <section id="downloads" style="margin-top:0">
+      <h2>Download</h2>
+      <div class="dl">
+        <a href="downloads/feastfall-presskit.zip" download>
+          <b>Everything</b>
+          <span>Screenshots, logos, key art, store art, GIFs, music and the factsheet.</span>
+          <em>48 MB</em>
+        </a>
+        <a href="downloads/feastfall-screenshots.zip" download>
+          <b>Screenshots</b>
+          <span>1920×1080 PNG.</span>
+          <em>13 MB</em>
+        </a>
+        <a href="downloads/feastfall-logo.zip" download>
+          <b>Logo &amp; icon</b>
+          <span>Transparent PNG.</span>
+          <em>1.8 MB</em>
+        </a>
+        <a href="downloads/feastfall-keyart.zip" download>
+          <b>Key art</b>
+          <span>Hero, capsules and the itch cover. The 3840×1240 hero is the text-free one.</span>
+          <em>5.6 MB</em>
+        </a>
+        <a href="downloads/feastfall-store-art.zip" download>
+          <b>Store art</b>
+          <span>Remaining storefront slots — library, background, bundle and event.</span>
+          <em>3.1 MB</em>
+        </a>
+        <a href="downloads/feastfall-gifs.zip" download>
+          <b>GIFs &amp; alpha clips</b>
+          <span>Transparent GIF + WebM.</span>
+          <em>22 MB</em>
+        </a>
+        <a href="downloads/feastfall-music.zip" download>
+          <b>Music</b>
+          <span>Main theme, MP3.</span>
+          <em>3.6 MB</em>
+        </a>
+      </div>
+    </section>
+
+    <section id="factsheet">
+      <h2>Factsheet</h2>
+      <table class="facts">
+        <tr><th>Title</th><td>Feastfall</td></tr>
+        <tr><th>Genre</th><td>A roguelite buffet-builder · roguelite deckbuilder</td></tr>
+        <tr><th>Developer</th><td>Yuzuki Game Studio</td></tr>
+        <tr><th>Publisher</th><td>PlayWay S.A.</td></tr>
+        <tr><th>Based in</th><td>Türkiye</td></tr>
+        <tr><th>Founded</th><td>1 June 2026</td></tr>
+        <tr><th>Team</th><td>2 people</td></tr>
+        <tr><th>Release date</th><td>Q4 2026</td></tr>
+        <tr><th>Price</th><td>$7.99 USD</td></tr>
+        <tr><th>Platforms</th><td>Windows · macOS · Linux · Browser (itch.io)</td></tr>
+        <tr><th>Storefronts</th><td>Steam · itch.io</td></tr>
+        <tr><th>Players</th><td>Single-player</td></tr>
+        <tr><th>Demo</th><td>Free demo - 16 service + ascension, with charm set of 80+ and 3 different kitchens available</td></tr>
+        <tr><th>Languages</th><td>12 — English, German, Spanish, French, Japanese, Korean, Polish, Portuguese (BR), Russian, Turkish, Chinese (Simplified), Chinese (Traditional)</td></tr>
+        <tr><th>Engine</th><td>React 19 + TypeScript + Vite, packaged with Electron</td></tr>
+        <tr><th>Age rating</th><td>Unrated</td></tr>
+        <tr><th>Steam</th><td><a href="https://store.steampowered.com/app/4904080/Feastfall/">https://store.steampowered.com/app/4904080/Feastfall/</a></td></tr>
+        <tr><th>Steam demo</th><td><a href="https://store.steampowered.com/app/4908530/Feastfall_Demo/">https://store.steampowered.com/app/4908530/Feastfall_Demo/</a></td></tr>
+        <tr><th>itch.io</th><td><a href="https://yuzukigamestudio.itch.io/feastfall">https://yuzukigamestudio.itch.io/feastfall</a></td></tr>
+        
+        
+        <tr><th>Trailer</th><td><a href="https://youtu.be/ArAjUOO85bY">https://youtu.be/ArAjUOO85bY</a></td></tr>
+        <tr><th>Discord</th><td><a href="https://discord.gg/rfc9b5kWG7">https://discord.gg/rfc9b5kWG7</a></td></tr>
+        <tr><th>Social</th><td><a href="https://x.com/yuzukigamestd">X</a> · <a href="https://www.linkedin.com/company/yuzuki-game-studio">LinkedIn</a></td></tr>
+        <tr><th>Press contact</th><td><a href="mailto:yuzukigamestudio@gmail.com">yuzukigamestudio@gmail.com</a></td></tr>
+      </table>
+    </section>
+  </div>
+
+  <div class="tray">
+    <section id="description" style="margin-top:0">
+      <h2>Description</h2>
+      
+  <div class="copyblock">
+    <span class="len">One line</span>
+    <div id="d-one"><p>A roguelite deckbuilder about cooking three courses for monsters who devour worlds and never feel full.</p></div>
+  </div>
+      
+  <div class="copyblock">
+    <span class="len">Short — 50 words</span>
+    <div id="d-short"><p>Abducted by monsters who tasted your cooking and now refuse to eat anything else. Build menus from food cards, complete recipes for huge multipliers, and feed the beast enough calories to survive each service. A roguelite deckbuilder where the buffet bites back.</p></div>
+  </div>
+      
+  <div class="copyblock">
+    <span class="len">Long — 200 words</span>
+    <div id="d-long"><p>You were the best chef in the city. Then the Vorath arrived — an ancient species from a dimension where nothing grows and nothing has flavour. They consume worlds and never feel full, until one of their scouts intercepts your cooking show and sets off a Hunger Cascade across their civilisation. They didn't invade Earth for land. They invaded for a reservation.</p>
+      <p>Feastfall is a roguelite deckbuilder set in the Grand Kitchen of Khrath, stitched together from abducted human kitchens. Every service is three courses — Appetizer, Main, Dessert — against a rising calorie wall. You plate up to five ingredient cards at a time, and the game scores the best possible split of that plate into recipes: line the right ingredients up and the multipliers stack.</p>
+      <p>Between services you shop. Ninety charms across four rarities bend the maths — flat calorie bonuses, multiplier engines, economy snowballs and outright rule-breakers — and you can only wear eight. Card packs upgrade your deck, cookbooks widen your menu, and the guest at the counter brings a demand that rewrites the rules for the whole service.</p>
+      <p>Clear sixteen services and the Three Course Treaty holds. Miss the wall on the third course and you are the next course.</p></div>
+  </div>
+    </section>
+  </div>
+
+  <div class="tray">
+    <section id="trailer" style="margin-top:0">
+      <h2>Trailer</h2>
+      <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/ArAjUOO85bY" title="Feastfall trailer" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+      <p style="margin-top:12px"><a href="https://youtu.be/ArAjUOO85bY">Watch on YouTube</a></p>
+    </section>
+  </div>
+
+  <div class="tray">
+    <section id="screenshots" style="margin-top:0">
+      <h2>Screenshots</h2>
+      <div class="grid">
+      <figure>
+        <a href="images/screenshots/01-menu.png" download><img src="images/preview/screenshots/01-menu.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Menu · 1920×1080<br><a href="images/screenshots/01-menu.png" download>download PNG · 1.4 MB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/screenshots/02-kitchen-select.png" download><img src="images/preview/screenshots/02-kitchen-select.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Kitchen select · 1920×1080<br><a href="images/screenshots/02-kitchen-select.png" download>download PNG · 426 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/screenshots/03-service.png" download><img src="images/preview/screenshots/03-service.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Service · 1920×1080<br><a href="images/screenshots/03-service.png" download>download PNG · 2.0 MB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/screenshots/04-shop.png" download><img src="images/preview/screenshots/04-shop.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Shop · 1920×1080<br><a href="images/screenshots/04-shop.png" download>download PNG · 1.5 MB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/screenshots/05-summary.png" download><img src="images/preview/screenshots/05-summary.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Summary · 1920×1080<br><a href="images/screenshots/05-summary.png" download>download PNG · 819 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/screenshots/06-compendium.png" download><img src="images/preview/screenshots/06-compendium.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Compendium · 1920×1080<br><a href="images/screenshots/06-compendium.png" download>download PNG · 627 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/screenshots/07-game-over.png" download><img src="images/preview/screenshots/07-game-over.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Game over · 1920×1080<br><a href="images/screenshots/07-game-over.png" download>download PNG · 1.2 MB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/screenshots/08-reward.png" download><img src="images/preview/screenshots/08-reward.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Reward · 1920×1080<br><a href="images/screenshots/08-reward.png" download>download PNG · 944 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/screenshots/09-deck.png" download><img src="images/preview/screenshots/09-deck.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Deck · 1920×1080<br><a href="images/screenshots/09-deck.png" download>download PNG · 502 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/screenshots/10-card-pack.png" download><img src="images/preview/screenshots/10-card-pack.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Card pack · 1920×1080<br><a href="images/screenshots/10-card-pack.png" download>download PNG · 1.5 MB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/screenshots/11-pack-reveal.png" download><img src="images/preview/screenshots/11-pack-reveal.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Pack reveal · 1920×1080<br><a href="images/screenshots/11-pack-reveal.png" download>download PNG · 1.5 MB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/screenshots/12-profile.png" download><img src="images/preview/screenshots/12-profile.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Profile · 1920×1080<br><a href="images/screenshots/12-profile.png" download>download PNG · 435 KB</a></figcaption>
+      </figure>
+      </div>
+    </section>
+  </div>
+
+  <div class="tray">
+    <section id="features" style="margin-top:0">
+      <h2>Features</h2>
+      <ul class="feat">
+        <li><b>Cook the best split, not the obvious one</b> — Plate up to 5 of 7 ingredients; the scorer finds the highest-value way to carve that plate into recipes, so ordering never punishes you and greedy plates get genuinely interesting.</li>
+        <li><b>90 charms, 4 rarities, 8 slots</b> — Commons add utility, rares lean into a strategy, epics change rules, legendaries are whole engines. 30 of the 90 are earned through play and revealed one at a time.</li>
+        <li><b>35 recipes across three courses</b> — Discover and level them through cookbooks mid-run. Recipes level up, so a build can commit to one dish and make it monstrous.</li>
+        <li><b>The guest changes the rules</b> — Ten rule-twisting cravings — a diner who halves anything with bread in it, a tax collector who takes 50 coins off the top, a warden who permanently cuts a card from your deck after every serve. You shop against a known guest, so you can plan for them.</li>
+        <li><b>7 kitchens, 4 difficulties</b> — Each kitchen is a different deck bias and signature charm, unlocked by how you actually play (500 steaks played, 500 coins spent). Difficulty unlocks sequentially — win to open the next.</li>
+        <li><b>A 16-service run, then endless</b> — Boss services every fourth sitting spike the wall and pay bigger. Clear service 16 to win, then keep going for the leaderboard.</li>
+        <li><b>Daily Challenge</b> — One world-shared, UTC-seeded run per day, drawn from seven scenarios that rewrite the deck, the shop or the hunger curve. Its own online board.</li>
+        <li><b>Built to be completed</b> — 27 Steam achievements, a Kitchen Compendium tracking every charm and recipe, a Chef Dossier with run history and records, and online leaderboards across six boards filterable by kitchen and difficulty.</li>
+        <li><b>12 languages at launch</b> — English, German, Spanish, French, Japanese, Korean, Polish, Portuguese (BR), Russian, Turkish, Simplified and Traditional Chinese.</li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="tray">
+    <section id="history" style="margin-top:0">
+      <h2>History</h2>
+      <h3>Food as the mechanic, not the skin</h3>
+      <p>Feastfall's design started from a refusal to reskin combat. A plate of ingredients is scored as a set, not a sequence — the game searches for the best way to split what you plated into recipes — so the tension is composition, not turn order. The hunger wall replaces an enemy's HP, coins replace loot, and the monster at the counter is a customer with a demand rather than a boss with an attack pattern.</p>
+      <h3>A kitchen stitched from other kitchens</h3>
+      <p>The fiction came out of the same instinct. The Vorath don't want conquest, they want a reservation: they abducted a chef and rebuilt a kitchen out of pieces of ours — one oven, one Ohio diner fridge, one Istanbul market stall. The game is about whether food can bridge two species with nothing in common, and it is played entirely from behind the counter.</p>
+      
+      
+    </section>
+  </div>
+
+  <div class="tray">
+    <section id="art" style="margin-top:0">
+      <h2>Logo &amp; art</h2>
+      <h3>Logo &amp; icon</h3><div class="grid">
+      <figure>
+        <a href="images/logo/feastfall-logo.png" download><img src="images/preview/logo/feastfall-logo.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Game wordmark, transparent (1280×374)<br><a href="images/logo/feastfall-logo.png" download>download PNG · 242 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/logo/yuzuki-game-studio-logo.png" download><img src="images/preview/logo/yuzuki-game-studio-logo.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Studio logo<br><a href="images/logo/yuzuki-game-studio-logo.png" download>download PNG · 1.5 MB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/logo/feastfall-icon-256.png" download><img src="images/preview/logo/feastfall-icon-256.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Game icon (256×256)<br><a href="images/logo/feastfall-icon-256.png" download>download PNG · 101 KB</a></figcaption>
+      </figure>
+      </div>
+      <h3>Key art</h3><div class="grid">
+      <figure>
+        <a href="images/keyart/feastfall-key-art-hero-3840x1240.png" download><img src="images/preview/keyart/feastfall-key-art-hero-3840x1240.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Key art, wide hero (3840×1240) — text-free, crop this for headers<br><a href="images/keyart/feastfall-key-art-hero-3840x1240.png" download>download PNG · 3.1 MB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/keyart/feastfall-key-art-1232x706.png" download><img src="images/preview/keyart/feastfall-key-art-1232x706.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Key art, main capsule (1232×706)<br><a href="images/keyart/feastfall-key-art-1232x706.png" download>download PNG · 934 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/keyart/feastfall-vertical-capsule-748x896.png" download><img src="images/preview/keyart/feastfall-vertical-capsule-748x896.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Vertical capsule (748×896)<br><a href="images/keyart/feastfall-vertical-capsule-748x896.png" download>download PNG · 627 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/keyart/feastfall-header-capsule-920x430.png" download><img src="images/preview/keyart/feastfall-header-capsule-920x430.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Header capsule (920×430)<br><a href="images/keyart/feastfall-header-capsule-920x430.png" download>download PNG · 525 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/keyart/feastfall-itch-cover-630x500.png" download><img src="images/preview/keyart/feastfall-itch-cover-630x500.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>itch.io cover (630×500)<br><a href="images/keyart/feastfall-itch-cover-630x500.png" download>download PNG · 515 KB</a></figcaption>
+      </figure>
+      </div>
+      <h3>Store art</h3>
+      <p>The rest of the storefront slots, at upload size. Press rarely need these — they are here so a storefront or bundle editor never has to ask.</p>
+      <div class="grid">
+      <figure>
+        <a href="images/storeart/feastfall-small-capsule-462x174.png" download><img src="images/preview/storeart/feastfall-small-capsule-462x174.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Small capsule (462×174)<br><a href="images/storeart/feastfall-small-capsule-462x174.png" download>download PNG · 112 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/storeart/feastfall-library-capsule-600x900.png" download><img src="images/preview/storeart/feastfall-library-capsule-600x900.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Steam library capsule (600×900)<br><a href="images/storeart/feastfall-library-capsule-600x900.png" download>download PNG · 589 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/storeart/feastfall-library-header-920x430.png" download><img src="images/preview/storeart/feastfall-library-header-920x430.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Steam library header (920×430)<br><a href="images/storeart/feastfall-library-header-920x430.png" download>download PNG · 525 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/storeart/feastfall-store-background-1438x810.png" download><img src="images/preview/storeart/feastfall-store-background-1438x810.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Store page background (1438×810) — ambient colour only, per Steam's spec<br><a href="images/storeart/feastfall-store-background-1438x810.png" download>download PNG · 234 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/storeart/feastfall-bundle-header-707x232.png" download><img src="images/preview/storeart/feastfall-bundle-header-707x232.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Bundle header (707×232)<br><a href="images/storeart/feastfall-bundle-header-707x232.png" download>download PNG · 211 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/storeart/feastfall-event-cover-800x450.png" download><img src="images/preview/storeart/feastfall-event-cover-800x450.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Event cover (800×450)<br><a href="images/storeart/feastfall-event-cover-800x450.png" download>download PNG · 429 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/storeart/feastfall-event-header-1920x622.png" download><img src="images/preview/storeart/feastfall-event-header-1920x622.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Event header (1920×622)<br><a href="images/storeart/feastfall-event-header-1920x622.png" download>download PNG · 1.1 MB</a></figcaption>
+      </figure>
+      </div>
+      <h3>Game pieces — transparent GIF / WebM</h3>
+      <p>Cut out on alpha, so they sit on any article background.</p>
+      <div class="grid">
+      <figure>
+        <a href="images/gifs/feastfall-ingredients.gif" download><video src="images/preview/gifs/feastfall-ingredients.webm" autoplay loop muted playsinline></video></a>
+        <figcaption>The seven ingredients<br><a href="images/gifs/feastfall-ingredients.gif" download>download GIF · 1.2 MB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/gifs/feastfall-recipes.png" download><img src="images/preview/gifs/feastfall-recipes.webp" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>Recipe cards<br><a href="images/gifs/feastfall-recipes.png" download>download PNG · 441 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/gifs/feastfall-charms.gif" download><video src="images/preview/gifs/feastfall-charms.webm" autoplay loop muted playsinline></video></a>
+        <figcaption>Charms<br><a href="images/gifs/feastfall-charms.gif" download>download GIF · 1.5 MB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/gifs/feastfall-card-upgrades.gif" download><video src="images/preview/gifs/feastfall-card-upgrades.webm" autoplay loop muted playsinline></video></a>
+        <figcaption>Card upgrades — Jumbo, Premium, Gilded<br><a href="images/gifs/feastfall-card-upgrades.gif" download>download GIF · 1.1 MB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/gifs/feastfall-card-packs.gif" download><video src="images/preview/gifs/feastfall-card-packs.webm" autoplay loop muted playsinline></video></a>
+        <figcaption>Card packs<br><a href="images/gifs/feastfall-card-packs.gif" download>download GIF · 2.5 MB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/gifs/feastfall-pack-opening.gif" download><video src="images/preview/gifs/feastfall-pack-opening.webm" autoplay loop muted playsinline></video></a>
+        <figcaption>Opening a pack<br><a href="images/gifs/feastfall-pack-opening.gif" download>download GIF · 12 MB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/gifs/feastfall-ingredients.webm" download><video src="images/gifs/feastfall-ingredients.webm" autoplay loop muted playsinline></video></a>
+        <figcaption>Ingredients (WebM, alpha)<br><a href="images/gifs/feastfall-ingredients.webm" download>download WEBM · 780 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/gifs/feastfall-charms.webm" download><video src="images/gifs/feastfall-charms.webm" autoplay loop muted playsinline></video></a>
+        <figcaption>Charms (WebM, alpha)<br><a href="images/gifs/feastfall-charms.webm" download>download WEBM · 944 KB</a></figcaption>
+      </figure>
+      <figure>
+        <a href="images/gifs/feastfall-card-packs.webm" download><video src="images/gifs/feastfall-card-packs.webm" autoplay loop muted playsinline></video></a>
+        <figcaption>Card packs (WebM, alpha)<br><a href="images/gifs/feastfall-card-packs.webm" download>download WEBM · 1.0 MB</a></figcaption>
+      </figure>
+      </div>
+    </section>
+  </div>
+
+  <div class="tray">
+    <section id="music" style="margin-top:0">
+      <h2>Music</h2>
+      
+      <div class="track">
+        <b>“Timer of the Ash” — main theme · 2:38 · MP3 48kHz stereo</b>
+        <audio controls preload="none" src="images/music/feastfall-timer-of-the-ash.mp3"></audio>
+        <a href="images/music/feastfall-timer-of-the-ash.mp3" download>download MP3 · 3.6 MB</a>
+      </div>
+      
+  <div class="copyblock">
+    <span class="len">Permission</span>
+    <div id="d-music"><p>Feastfall's main theme is free to use in videos, streams and other content, including monetized content, on any platform — coverage of the game or not. Credit it as “Timer of the Ash” — Feastfall (Yuzuki Game Studio) where you reasonably can. The track is not registered with Content ID or any similar system, so it will not generate a claim against your video. What you may not do is sell it, distribute it as a music release of your own, or claim authorship of it.</p></div>
+  </div>
+    </section>
+  </div>
+
+  <div class="tray">
+    <section id="video" style="margin-top:0">
+      <h2>Video &amp; monetization permission</h2>
+      
+  <div class="copyblock">
+    <span class="len">Permission</span>
+    <div id="d-monet"><p>You are permitted to create video and written content featuring Feastfall, including monetized content, on any platform (YouTube, Twitch, Kick, TikTok, and others). No separate license or written permission is required. This permission covers the demo and the full game, and it applies to gameplay footage, streams, reviews, and let's plays. You may keep any revenue from that content. The only thing we ask is that you don't re-upload the game's own trailer as your own content, and don't distribute the game itself.</p></div>
+  </div>
+    </section>
+  </div>
+
+  <div class="tray">
+    <section id="credits" style="margin-top:0">
+      <h2>Credits &amp; contact</h2>
+      <table class="facts">
+        <tr><th>Developed by</th><td>Yuzuki Game Studio — 2 people, Türkiye</td></tr>
+      </table>
+      <p style="margin-top:20px" class="contact">
+        <a href="mailto:yuzukigamestudio@gmail.com">yuzukigamestudio@gmail.com</a>
+      </p>
+      <p>Reviewers and streamers: email for a key. Say what you cover and where.</p>
+    </section>
+  </div>
+
+  <footer>
+    Developed by Yuzuki Game Studio · Türkiye · founded 1 June 2026<br>
+    Published by PlayWay S.A.<br>
+    Assets on this page may be used freely in coverage of the game.
+  </footer>
+</div>
+</body>
+</html>
